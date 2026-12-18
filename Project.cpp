@@ -114,7 +114,7 @@ void your_turn()
         {
             player1 = player1 + dice;
             player1 = snakes_and_ladders(player1);
-
+// knockback rule
             if (player1 == player2)
             {
                 player2 = 1;
@@ -139,7 +139,7 @@ void your_turn()
         {
             player2 = player2 + dice;
             player2 = snakes_and_ladders(player2);
-
+// knockback rule
             if (player2 == player1)
             {
                 player1 = 1;
