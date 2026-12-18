@@ -39,35 +39,13 @@ void painting()
 int nard();
 void showWelcome();
 
-void show_snakes_and_ladders()
-{
-    cout << "Ladders: 4->25, 13->46, 18->35, 33->49, 39->70, 41->85, 50->69, 62->81, 67->83, 74->92" << endl;
-    cout << "Snakes:  27->5, 40->3, 54->31, 66->45, 89->53, 97->78" << endl;
-    cout << endl;
-}
-
 int snakes_and_ladders(int position)
 {
-    // Ladders
-    if (position == 4)
-    {
-        cout << "Ladder! Climb up from 4 to 25." << endl;
-        position = 25;
-    }
-    else if (position == 13)
-    {
-        cout << "Ladder! Climb up from 13 to 46." << endl;
-        position = 46;
-    }
-    else if (position == 18)
+    // ladders
+    if (position == 18)
     {
         cout << "Ladder! Climb up from 18 to 35." << endl;
         position = 35;
-    }
-    else if (position == 33)
-    {
-        cout << "Ladder! Climb up from 33 to 49." << endl;
-        position = 49;
     }
     else if (position == 39)
     {
@@ -79,25 +57,10 @@ int snakes_and_ladders(int position)
         cout << "Ladder! Climb up from 41 to 85." << endl;
         position = 85;
     }
-    else if (position == 50)
-    {
-        cout << "Ladder! Climb up from 50 to 69." << endl;
-        position = 69;
-    }
-    else if (position == 62)
-    {
-        cout << "Ladder! Climb up from 62 to 81." << endl;
-        position = 81;
-    }
     else if (position == 67)
     {
         cout << "Ladder! Climb up from 67 to 83." << endl;
         position = 83;
-    }
-    else if (position == 74)
-    {
-        cout << "Ladder! Climb up from 74 to 92." << endl;
-        position = 92;
     }
     // Snakes
     else if (position == 27)
@@ -224,7 +187,6 @@ void play_again()
         play_selection();
         nard();
         painting();
-        show_snakes_and_ladders();
         your_turn();
 
 
@@ -244,7 +206,6 @@ int main()
     play_selection();
     nard();
     painting();
-    show_snakes_and_ladders();
     your_turn();
     play_again();
 
