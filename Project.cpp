@@ -114,6 +114,12 @@ void your_turn()
         {
             player1 = player1 + dice;
             player1 = snakes_and_ladders(player1);
+
+            if (player1 == player2)
+            {
+                player2 = 1;
+                cout << user_name1 << " landed on " << user_name2 << "! " << user_name2 << " goes back to square 1." << endl;
+            }
         }
 
         cout << user_name1 << " position: " << player1 << endl;
@@ -133,6 +139,12 @@ void your_turn()
         {
             player2 = player2 + dice;
             player2 = snakes_and_ladders(player2);
+
+            if (player2 == player1)
+            {
+                player1 = 1;
+                cout << user_name2 << " landed on " << user_name1 << "! " << user_name1 << " goes back to square 1." << endl;
+            }
         }
 
         cout << user_name2 << " position: " << player2 << endl;
